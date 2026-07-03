@@ -6,9 +6,9 @@
 
 | | Service | What you get |
 |---|---|---|
-| 🛠️ | **Custom Scrapers** | Built to your spec, code handed over to you — proven, delivered on Fiverr |
-| 📡 | **Managed Data Pipelines** | Hosted, monitored, delivered as API / Sheet / alert — in development |
-| 🤖 | **Hosted Scrapers** | Ready-to-run actors on Apify, pay-per-use — in development |
+| 🛠️ | **Custom Scrapers** | Built to your spec, code handed over to you — proven and delivered|
+| 📡 | **Managed Data Pipelines** | Hosted, monitored, delivered as API / Sheet / alert  |
+| 🤖 | **Hosted Scrapers** | Ready-to-run actors on Apify, pay-per-use |
 
 ## Tech Stack
 
